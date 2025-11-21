@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b4e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a2f6f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad)"/>
+  <circle cx="400" cy="250" r="80" fill="#6b46c1" opacity="0.3"/>
+  <circle cx="600" cy="400" r="100" fill="#6b46c1" opacity="0.2"/>
+  <circle cx="200" cy="350" r="60" fill="#6b46c1" opacity="0.25"/>
+  <text x="400" y="310" font-family="Arial" font-size="24" fill="#e8e4f3" text-anchor="middle" opacity="0.7">Project Image</text>
+</svg>
