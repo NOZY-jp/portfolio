@@ -49,7 +49,7 @@ export default function Home() {
     },
     // {
     //   title: "Cookey Typer",
-    //   description: "大人気ゲームCookie Clickerをコマンドラインゲームに昇華し、タイピングゲームへと変貌させた。堅牢なRust言語を用いて究極の抽象化に挑戦。",
+    //   description: "大人気ゲームCookie Clickerをコマンドラインゲームに昇華し、タイピングゲームへと変貌させた。構造的に堅牢なRust言語を用いて究極の抽象化に挑戦。",
     //   technologies: ["Rust"],
     //   imageUrl: "/cookeyTyper.jpg",
     //   projectUrl: "https://nozyjp.com/blueprint-protocol",
