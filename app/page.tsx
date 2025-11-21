@@ -1,65 +1,117 @@
-import Image from "next/image";
+import ProfileCard from "./components/ProfileCard";
+import SocialLinks from "./components/SocialLinks";
+import ScrollDown from "./components/ScrollDown";
+import AboutSection from "./components/AboutSection";
+import PortfolioSection from "./components/PortfolioSection";
 
 export default function Home() {
+  const socialLinks = [
+    { name: "YouTube", url: "https://youtube.com/@NOZY_jp", icon: "youtube" },
+    { name: "X (Twitter)", url: "https://x.com/NOZY_jp", icon: "x" },
+    { name: "GitHub", url: "https://github.com/NOZY-jp", icon: "github" },
+  ];
+
+  const skills = [
+    { name: "Python", category: "language" as const, level: "advanced" as const },
+    { name: "TypeScript", category: "language" as const, level: "intermediate" as const },
+    { name: "Rust", category: "language" as const, level: "beginner" as const },
+    { name: "Next.js", category: "framework" as const, level: "beginner" as const },
+    { name: "Svelte", category: "framework" as const, level: "beginner" as const },
+    { name: "Flask", category: "framework" as const, level: "intermediate" as const },
+    { name: "Git", category: "tool" as const, level: "intermediate" as const },
+    { name: "Docker", category: "tool" as const, level: "beginner" as const },
+  ];
+
+  const portfolios = [
+    {
+      title: "Ackunity",
+      description: "複数の通知プラットフォームを一元管理するwebアプリケーション。モダンなSvelteフレームワークを用いてクロスプラットフォームを実現。",
+      technologies: ["Svelte", "TypeScript", "Tailwind CSS"],
+      imageUrl: "/ackunity.png",
+      projectUrl: "https://ackunity.com",
+      githubUrl: "https://github.com/ackunity",
+    },
+    {
+      title: "Blueprint Protocol",
+      description: "幅広く深い知識と根気を要する超高難易度CTF。あなたは真実にたどり着けるか。。。",
+      technologies: ["Flask", "Python", "Jinja"],
+      imageUrl: "/blueprintProtocol.png",
+      projectUrl: "https://nozyjp.com/blueprint-protocol",
+      githubUrl: "https://github.com/NOZY-jp/IBS",
+    },
+    {
+      title: "The Gatekeeper",
+      description: "初心者に寄り添った入門編CTF。謎解きを楽しみながらWebサイトに詳しくなれるかも！？",
+      technologies: ["Flask", "Python", "Jinja"],
+      imageUrl: "/theGatekeeper.jpg",
+      projectUrl: "https://nozyjp.com/blueprint-protocol",
+      githubUrl: "https://github.com/NOZY-jp/IBS",
+    },
+    // {
+    //   title: "Cookey Typer",
+    //   description: "大人気ゲームCookie Clickerをコマンドラインゲームに昇華し、タイピングゲームへと変貌させた。構造的に堅牢なRust言語を用いて究極の抽象化に挑戦。",
+    //   technologies: ["Rust"],
+    //   imageUrl: "/cookeyTyper.jpg",
+    //   projectUrl: "https://nozyjp.com/blueprint-protocol",
+    //   githubUrl: "https://github.com/NOZY-jp/IBS",
+    // },
+    // {
+    //   title: "Cookey Typer Python",
+    //   description: "大人気ゲームCookie Clickerをコマンドラインゲームに昇華し、Pythonを用いたタイピングゲームへと変貌させた。",
+    //   technologies: ["Python"],
+    //   imageUrl: "/cookeyTyperPython.jpg",
+    // },
+    {
+      title: "Portfolio Website",
+      description: "Next.jsとTailwind CSSを使用したモダンなポートフォリオサイト。レスポンシブデザインとスムーズなアニメーションを実装。",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
+      imageUrl: "/portfolio.jpg",
+      githubUrl: "https://github.com/NOZY-jp/portfolio-website",
+    },
+  ];
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-background">
+      {/* Hero Section */}
+      <section className="min-h-screen flex flex-col items-center justify-center px-4 py-20 relative">
+        <div className="flex-1 flex flex-col items-center justify-center gap-12 w-full">
+          <ProfileCard
+            name="林希望"
+            nameEn="Nozomi Hayashi"
+            university="立命館大学情報理工学部"
+            affiliations={[
+              { name: "RCC", url: "http://www.rcc.ritsumei.ac.jp/" },
+              { name: "RiPPro", url: "https://rippro.github.io/" },
+            ]}
+            imageUrl="/profile.jpg"
+          />
+
+          <SocialLinks links={socialLinks} />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="pb-10">
+          <ScrollDown />
         </div>
-      </main>
+      </section>
+
+      {/* About Section */}
+      <AboutSection
+        title="About Me"
+        description={`こんにちは！立命館大学情報理工学部で学んでいます。
+Web開発やソフトウェアエンジニアリングに興味があり、日々学習を続けています。
+
+RCCとRiPProに所属し、様々なプロジェクトに取り組んでいます。
+新しい技術を学ぶことが好きで、チーム開発の経験も積んでいます。`}
+        skills={skills}
+      />
+
+      {/* Portfolio Section */}
+      <PortfolioSection portfolios={portfolios} />
+
+      {/* Footer */}
+      <footer className="py-8 text-center text-foreground/50 border-t border-purple-accent/20">
+        <p>&copy; 2025 Nozomi Hayashi. All rights reserved.</p>
+      </footer>
     </div>
   );
 }
