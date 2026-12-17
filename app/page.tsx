@@ -7,7 +7,7 @@ import PortfolioSection from "./components/PortfolioSection";
 export default function Home() {
   const socialLinks = [
     { name: "YouTube", url: "https://youtube.com/@NOZY_jp", icon: "youtube" },
-    { name: "X (Twitter)", url: "https://x.com/NOZY_jp", icon: "x" },
+    { name: "X (Twitter)", url: "https://x.com/nozyjp", icon: "x" },
     { name: "GitHub", url: "https://github.com/NOZY-jp", icon: "github" },
   ];
 
@@ -28,7 +28,6 @@ export default function Home() {
       description: "複数の通知プラットフォームを一元管理するwebアプリケーション。モダンなSvelteフレームワークを用いてクロスプラットフォームを実現。",
       technologies: ["Svelte", "TypeScript", "Tailwind CSS"],
       imageUrl: "/ackunity.png",
-      projectUrl: "https://ackunity.com",
       githubUrl: "https://github.com/ackunity",
     },
     {
@@ -36,16 +35,14 @@ export default function Home() {
       description: "幅広く深い知識と根気を要する超高難易度CTF。あなたは真実にたどり着けるか。。。",
       technologies: ["Flask", "Python", "Jinja"],
       imageUrl: "/blueprintProtocol.png",
-      projectUrl: "https://nozyjp.com/blueprint-protocol",
-      githubUrl: "https://github.com/NOZY-jp/IBS",
+      projectUrl: "https://bp.nozyjp.com",
     },
     {
       title: "The Gatekeeper",
       description: "初心者に寄り添った入門編CTF。謎解きを楽しみながらWebサイトに詳しくなれるかも！？",
       technologies: ["Flask", "Python", "Jinja"],
       imageUrl: "/theGatekeeper.jpg",
-      projectUrl: "https://nozyjp.com/blueprint-protocol",
-      githubUrl: "https://github.com/NOZY-jp/IBS",
+      projectUrl: "https://gatekeeper.nozyjp.com",
     },
     // {
     //   title: "Cookey Typer",
@@ -66,7 +63,7 @@ export default function Home() {
       description: "Next.jsとTailwind CSSを使用したモダンなポートフォリオサイト。レスポンシブデザインとスムーズなアニメーションを実装。",
       technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
       imageUrl: "/portfolio.jpg",
-      githubUrl: "https://github.com/NOZY-jp/portfolio-website",
+      githubUrl: "https://github.com/NOZY-jp/portfolio",
     },
   ];
 
